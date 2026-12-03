@@ -14,8 +14,8 @@ public class AssetSharingPlatform {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        MainMenu m1 = new MainMenu();
-        m1.setVisible(true);
+        LoginMenu mi = new LoginMenu();
+        mi.setVisible(true);
     }
     
 }
