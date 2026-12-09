@@ -57,21 +57,26 @@ public class LoginMenu extends javax.swing.JFrame {
 
         jButton1.setBackground(new java.awt.Color(255, 0, 0));
         jButton1.setText("Exit");
+        jButton1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton1ActionPerformed(evt);
             }
         });
 
+        jButton2.setBackground(new java.awt.Color(224, 224, 224));
         jButton2.setText("Login");
+        jButton2.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton2.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton2ActionPerformed(evt);
             }
         });
 
+        jButton3.setBackground(new java.awt.Color(224, 224, 224));
         jButton3.setText("Sign up");
 
+        jButton4.setBackground(new java.awt.Color(224, 224, 224));
         jButton4.setText("Admin login");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());

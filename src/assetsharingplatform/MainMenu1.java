@@ -16,6 +16,7 @@ public class MainMenu1 extends javax.swing.JFrame {
     public MainMenu1() {
         initComponents();
         BottomPanel.setLayout(new java.awt.BorderLayout());
+        SwitchScreens(new ProfileMenu());
     }
     
     public void SwitchScreens (javax.swing.JPanel newPanel) {
@@ -26,10 +27,12 @@ public class MainMenu1 extends javax.swing.JFrame {
         
     }
     
+    
  public MainMenu1(String Uname) {
         initComponents();
         UsernameTxt.setText(Uname);
         BottomPanel.setLayout(new java.awt.BorderLayout());
+        SwitchScreens(new ProfileMenu());
     }
     /**
      * This method is called from within the constructor to initialize the form.
@@ -48,22 +51,26 @@ public class MainMenu1 extends javax.swing.JFrame {
         jButton4 = new javax.swing.JButton();
         UsernameTxt = new javax.swing.JLabel();
         BottomPanel = new javax.swing.JPanel();
-        jButton5 = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         TopPanel.setBackground(java.awt.SystemColor.activeCaptionBorder);
 
+        jButton1.setBackground(new java.awt.Color(253, 253, 253));
         jButton1.setText("Profile");
+        jButton1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton1ActionPerformed(evt);
             }
         });
 
+        jButton2.setBackground(new java.awt.Color(253, 253, 253));
         jButton2.setText("Home");
 
+        jButton3.setBackground(new java.awt.Color(253, 253, 253));
         jButton3.setText("Settings");
+        jButton3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton3.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton3ActionPerformed(evt);
@@ -72,6 +79,7 @@ public class MainMenu1 extends javax.swing.JFrame {
 
         jButton4.setBackground(new java.awt.Color(255, 0, 0));
         jButton4.setText("Exit");
+        jButton4.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton4.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton4ActionPerformed(evt);
@@ -116,28 +124,15 @@ public class MainMenu1 extends javax.swing.JFrame {
 
         BottomPanel.setBackground(new java.awt.Color(204, 204, 204));
 
-        jButton5.setText("New folder");
-        jButton5.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton5ActionPerformed(evt);
-            }
-        });
-
         javax.swing.GroupLayout BottomPanelLayout = new javax.swing.GroupLayout(BottomPanel);
         BottomPanel.setLayout(BottomPanelLayout);
         BottomPanelLayout.setHorizontalGroup(
             BottomPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(BottomPanelLayout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jButton5, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(492, Short.MAX_VALUE))
+            .addGap(0, 600, Short.MAX_VALUE)
         );
         BottomPanelLayout.setVerticalGroup(
             BottomPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(BottomPanelLayout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jButton5, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(334, Short.MAX_VALUE))
+            .addGap(0, 415, Short.MAX_VALUE)
         );
 
         getContentPane().add(BottomPanel, java.awt.BorderLayout.CENTER);
@@ -154,12 +149,8 @@ public class MainMenu1 extends javax.swing.JFrame {
     }//GEN-LAST:event_jButton3ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        
+SwitchScreens(new ProfileMenu());      
     }//GEN-LAST:event_jButton1ActionPerformed
-
-    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton5ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -204,7 +195,6 @@ public class MainMenu1 extends javax.swing.JFrame {
     private javax.swing.JButton jButton2;
     private javax.swing.JButton jButton3;
     private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
     private javax.swing.JProgressBar jProgressBar1;
     // End of variables declaration//GEN-END:variables
 }
