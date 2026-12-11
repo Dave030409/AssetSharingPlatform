@@ -105,6 +105,8 @@ public class NewFolder extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jButton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton6ActionPerformed
+        NewAsset MN = new NewAsset();
+        MN.setVisible(true);
         this.dispose();
     }//GEN-LAST:event_jButton6ActionPerformed
 
