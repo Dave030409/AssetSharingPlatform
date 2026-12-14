@@ -4,6 +4,9 @@
  */
 package assetsharingplatform;
 
+import java.io.File;
+import javax.swing.JFileChooser;
+
 /**
  *
  * @author Dor20S
@@ -137,15 +140,21 @@ public class NewAsset1 extends javax.swing.JFrame {
         MN.setVisible(true);
         this.dispose();
     }//GEN-LAST:event_jButton6ActionPerformed
-
+//\\\\yb-srv-ybdc-fsc\\pupils$\\Homefolders\\2020\\dor20s\\Documents
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
-        try {
-    java.io.File folder = new java.io.File("\\\\yb-srv-ybdc-fsc\\pupils$\\Homefolders\\2020\\dor20s\\Documents\\My Pictures"); 
-    if (java.awt.Desktop.isDesktopSupported()) {
-        java.awt.Desktop.getDesktop().open(folder);
-    }
-} catch (java.io.IOException ex) {
-    ex.printStackTrace();
+       JFileChooser file_upload = new JFileChooser(); //I found a youtube video from Career & Tech HQ for helping me upload files
+       int res = file_upload.showOpenDialog(null);
+       if(res == JFileChooser.APPROVE_OPTION) {
+           File file_path = new File(file_upload.getSelectedFile().getAbsolutePath());
+           System.out.println(file_path);
+
+// try {
+    //java.io.File folder = new java.io.File("\\\\\\\\yb-srv-ybdc-fsc\\\\pupils$\\\\Homefolders\\\\2020\\\\dor20s\\\\Documents "); 
+   // if (java.awt.Desktop.isDesktopSupported()) {
+        //java.awt.Desktop.getDesktop().open(folder);
+    //}
+//} catch (java.io.IOException ex) {
+   // ex.printStackTrace();
 }
     }//GEN-LAST:event_jButton2ActionPerformed
 
